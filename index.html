@@ -1,0 +1,424 @@
+<!DOCTYPE html>
+<html lang="pt">
+  <head>
+    <meta charset="UTF-8" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+      integrity="sha512-SnH5WK+bZxgPHs44uWIX+LLJAJ9/2PkPKZ5QiAj6Ta86w+fsb2TkcmfRyVX3pBnMFcV7oQPJkl9QevSCWr3W6A=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style/output.css" />
+    <title>Cafeteria</title>
+  </head>
+  <body class="bg relative">
+    <header class="w-full border-b-2 border bg fixed z-20">
+      <nav
+        class="mx-auto w-9/10 flex justify-between items-center py-1.5 bg max-w-7xl"
+      >
+        <a href="#"
+          ><img
+            class="w-15 h-13"
+            src="https://i.ibb.co/yp84LgK/logo.png"
+            alt="Logotipo da cafeteria"
+        /></a>
+
+        <ul class="hidden md:flex gap-5">
+          <a
+            href="#home"
+            class="text-white hover:text-[#d3ad7f] hover:underline"
+            >Home</a
+          >
+          <a
+            href="#sobre"
+            class="text-white hover:text-[#d3ad7f] hover:underline"
+            >Sobre</a
+          >
+          <a
+            href="#menu"
+            class="text-white hover:text-[#d3ad7f] hover:underline"
+            >Menu</a
+          >
+          <a
+            href="#avaliacao"
+            class="text-white hover:text-[#d3ad7f] hover:underline"
+            >Avaliação</a
+          >
+          <a
+            href="#endereco"
+            class="text-white hover:text-[#d3ad7f] hover:underline"
+            >Endereço</a
+          >
+        </ul>
+        <div class="flex gap-5">
+          <i
+            class="fa-solid fa-magnifying-glass text-white cursor-pointer hover:text-[#d3ad7f]"
+          ></i>
+          <i
+            class="fa-solid fa-cart-shopping text-white cursor-pointer hover:text-[#d3ad7f]"
+          ></i>
+          <div class="flex md:hidden z-20" id="menu-mobile">
+            <i
+              class="fa-solid fa-bars text-white cursor-pointer hover:text-[#d3ad7f]"
+            ></i>
+          </div>
+          <div class="hidden z-20" id="menu-mobile-x">
+            <i
+              class="fa-solid fa-x text-[16px] text-white cursor-pointer hover:text-[#d3ad7f]"
+            ></i>
+          </div>
+        </div>
+      </nav>
+      <ul
+        class="gap-5 flex flex-col mt-2 mx-auto w-9/10 py-1.5 bg max-w-7xl hidden"
+        id="mobile-nav-list"
+      >
+        <a href="#home" class="text-white hover:text-[#d3ad7f] hover:underline"
+          >Home</a
+        >
+        <a href="#sobre" class="text-white hover:text-[#d3ad7f] hover:underline"
+          >Sobre</a
+        >
+        <a href="#menu" class="text-white hover:text-[#d3ad7f] hover:underline"
+          >Menu</a
+        >
+        <a
+          href="#avaliacao"
+          class="text-white hover:text-[#d3ad7f] hover:underline"
+          >Avaliação</a
+        >
+        <a
+          href="#endereco"
+          class="text-white hover:text-[#d3ad7f] hover:underline"
+          >Endereço</a
+        >
+      </ul>
+    </header>
+
+    <section
+      id="home"
+      class="w-full flex items-center justify-baseline bg-[url(https://i.ibb.co/t41TrTy/home-img.jpg)] h-screen bg-cover bg-center"
+    >
+      <div class="w-9/10 max-w-7xl mx-auto">
+        <div
+          class="max-w-[600px] flex flex-col gap-5 md:gap-10 text-white items-start"
+        >
+          <h2 class="text-4xl md:text-6xl font-bold">Melhor café da região</h2>
+          <p class="text-lg md:text-2xl text-balance font-[200]">
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Sequi
+            quaerat id consectetur amet maxime sint ex officiis quasi minima,
+            retem minus placeat ullam. Culpa, tempore totam?
+          </p>
+          <button
+            class="bg-[#d3ad7f] font-bold text-white px-5 py-2 transition-all cursor-pointer hover:pr-9"
+          >
+            pegue o seu agora
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <section id="sobre" class="w-full mt-[100px]">
+      <div class="flex flex-col gap-15 mx-auto max-w-7xl w-9/10 text-white">
+        <h2 class="text-center text-5xl font-bold">
+          <span class="text-[#d3ad7f]">Sobre</span> Nós
+        </h2>
+        <div
+          class="flex bg-[#13131a] items-center justify-center flex-wrap gap-10"
+        >
+          <img
+            src="https://i.ibb.co/M7SM4tD/about-img.jpg"
+            class="flex grow shrink basis-[300px]"
+          />
+          <div
+            class="flex flex-col items-center py-3 px-4 text-center md:items-start md:text-start gap-5 grow shrink basis-[450px]"
+          >
+            <h3 class="text-3xl font-bold">O que faz o nosso café especial</h3>
+            <p class="text-lg font-[200]">
+              <span class="block mb-7"
+                >Lorem ipsum, dolor sit amet consectetur adipisicing elit.
+                Repudiandae maiores autem quam tempora, magnam ipsum modi et
+                reprehenderit, asperiores eaque totam ex magni sit, nemo
+                officiis voluptatibus similique ipsam possimus!</span
+              >
+              <span class="block">
+                Lorem ipsum dolor sit amet consectetur adipisicing elit. Magni,
+                assumenda rem fugit aliquid ullam solut</span
+              >
+            </p>
+            <button
+              class="bg-[#d3ad7f] font-bold text-white px-5 py-2 transition-all cursor-pointer inline-block hover:pr-9"
+            >
+              saiba mais
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="menu" class="w-full mt-[100px]">
+      <div class="flex flex-col gap-15 mx-auto max-w-7xl w-9/10 text-white">
+        <h2 class="text-center text-5xl font-bold">
+          <span class="text-[#d3ad7f]">Nosso</span> Menu
+        </h2>
+
+        <div class="flex flex-wrap gap-5 items-center justify-center">
+          <div
+            class="flex justify-center items-center px-20 cursor-pointer py-6 gap-1 flex-col text-center border shrink basis-[413.33px] grow-[.1] hover:bg-white hover:text-black transition-all ease-in-out duration-300"
+          >
+            <img
+              src="https://i.ibb.co/XkGk0YY/menu-1.png"
+              alt="cafe-1"
+              class="w-32 h-32"
+            />
+            <p class="font-[700] text-xl">Café Coado</p>
+            <p class="font-bold text-2xl">
+              15.000 kz<del class="font-[200] inline-block ml-1 text-[14px]"
+                >200.00</del
+              >
+            </p>
+            <button
+              class="bg-[#d3ad7f] font-bold text-white px-5 py-2 transition-all cursor-pointer"
+            >
+              add to cart
+            </button>
+          </div>
+
+          <div
+            class="flex justify-center items-center px-20 cursor-pointer py-6 gap-1 flex-col text-center border shrink basis-[413.33px] grow-[.1] hover:bg-white hover:text-black transition-all ease-in-out duration-300"
+          >
+            <img
+              src="https://i.ibb.co/XkGk0YY/menu-1.png"
+              alt="cafe-1"
+              class="w-32 h-32"
+            />
+            <p class="font-[700] text-xl">Café Coado</p>
+            <p class="font-bold text-2xl">
+              15.000 kz<del class="font-[200] inline-block ml-1 text-[14px]"
+                >200.00</del
+              >
+            </p>
+            <button
+              class="bg-[#d3ad7f] font-bold text-white px-5 py-2 transition-all cursor-pointer"
+            >
+              add to cart
+            </button>
+          </div>
+
+          <div
+            class="flex justify-center items-center px-20 cursor-pointer py-6 gap-1 flex-col text-center border shrink basis-[413.33px] grow-[.1] hover:bg-white hover:text-black transition-all ease-in-out duration-300"
+          >
+            <img
+              src="https://i.ibb.co/XkGk0YY/menu-1.png"
+              alt="cafe-1"
+              class="w-32 h-32"
+            />
+            <p class="font-[700] text-xl">Café Coado</p>
+            <p class="font-bold text-2xl">
+              15.000 kz<del class="font-[200] inline-block ml-1 text-[14px]"
+                >200.00</del
+              >
+            </p>
+            <button
+              class="bg-[#d3ad7f] font-bold text-white px-5 py-2 transition-all cursor-pointer"
+            >
+              add to cart
+            </button>
+          </div>
+
+          <div
+            class="flex justify-center items-center px-20 cursor-pointer py-6 gap-1 flex-col text-center border shrink basis-[413.33px] grow-[.1] hover:bg-white hover:text-black transition-all ease-in-out duration-300"
+          >
+            <img
+              src="https://i.ibb.co/XkGk0YY/menu-1.png"
+              alt="cafe-1"
+              class="w-32 h-32"
+            />
+            <p class="font-[700] text-xl">Café Coado</p>
+            <p class="font-bold text-2xl">
+              15.000 kz<del class="font-[200] inline-block ml-1 text-[14px]"
+                >200.00</del
+              >
+            </p>
+            <button
+              class="bg-[#d3ad7f] font-bold text-white px-5 py-2 transition-all cursor-pointer"
+            >
+              add to cart
+            </button>
+          </div>
+
+          <div
+            class="flex justify-center items-center px-20 cursor-pointer py-6 gap-1 flex-col text-center border shrink basis-[413.33px] grow-[.1] hover:bg-white hover:text-black transition-all ease-in-out duration-300"
+          >
+            <img
+              src="https://i.ibb.co/XkGk0YY/menu-1.png"
+              alt="cafe-1"
+              class="w-32 h-32"
+            />
+            <p class="font-[700] text-xl">Café Coado</p>
+            <p class="font-bold text-2xl">
+              15.000 kz<del class="font-[200] inline-block ml-1 text-[14px]"
+                >200.00</del
+              >
+            </p>
+            <button
+              class="bg-[#d3ad7f] font-bold text-white px-5 py-2 transition-all cursor-pointer"
+            >
+              add to cart
+            </button>
+          </div>
+
+          <div
+            class="flex justify-center items-center px-20 cursor-pointer py-6 gap-1 flex-col text-center border shrink basis-[413.33px] grow-[.1] hover:bg-white hover:text-black transition-all ease-in-out duration-300"
+          >
+            <img
+              src="https://i.ibb.co/XkGk0YY/menu-1.png"
+              alt="cafe-1"
+              class="w-32 h-32"
+            />
+            <p class="font-[700] text-xl">Café Coado</p>
+            <p class="font-bold text-2xl">
+              15.000 kz<del class="font-[200] inline-block ml-1 text-[14px]"
+                >200.00</del
+              >
+            </p>
+            <button
+              class="bg-[#d3ad7f] font-bold text-white px-5 py-2 transition-all cursor-pointer"
+            >
+              add to cart
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="avaliacao" class="w-full mt-[100px]">
+      <div class="flex flex-col gap-15 mx-auto max-w-7xl w-9/10 text-white">
+        <h2 class="text-center text-5xl font-bold">
+          <span class="text-[#d3ad7f]">Nossos</span> Clientes
+        </h2>
+        <div class="flex flex-wrap gap-5 items-center justify-center">
+          <div
+            class="flex justify-center items-center p-10 cursor-pointer gap-5 flex-col text-center border shrink grow-[.1] basis-[413.33px]"
+          >
+            <img
+              src="https://i.ibb.co/8dT8L8V/quote-img.png"
+              alt="dois pontos"
+            />
+            <p class="text-balance">
+              Lorem ipsum dolor, sit amet consectetur adipisicing elit. At
+              accusantium repellat consequuntur nemo nesciunt, aliquam est esse
+              eos vel tempora! Temporibus adipisci atque laborum ab nobis a nam
+              pariatur accusamus?
+            </p>
+            <img
+              src="https://i.ibb.co/4JLPK4b/pic-2.png"
+              alt=""
+              class="rounded-[50%] w-20 h-20"
+            />
+            <h3 class="font-bold text-2xl">Elizabeth Caolo</h3>
+          </div>
+
+          <div
+            class="flex justify-center items-center p-10 cursor-pointer gap-5 flex-col text-center border shrink grow-[.1] basis-[413.33px]"
+          >
+            <img
+              src="https://i.ibb.co/8dT8L8V/quote-img.png"
+              alt="dois pontos"
+            />
+            <p class="text-balance">
+              Lorem ipsum dolor, sit amet consectetur adipisicing elit. At
+              accusantium repellat consequuntur nemo nesciunt, aliquam est esse
+              eos vel tempora! Temporibus adipisci atque laborum ab nobis a nam
+              pariatur accusamus?
+            </p>
+            <img
+              src="https://i.ibb.co/4JLPK4b/pic-2.png"
+              alt=""
+              class="rounded-[50%] w-20 h-20"
+            />
+            <h3 class="font-bold text-2xl">Elizabeth Caolo</h3>
+          </div>
+
+          <div
+            class="flex justify-center items-center p-10 cursor-pointer gap-5 flex-col text-center border shrink grow-[.1] basis-[413.33px]"
+          >
+            <img
+              src="https://i.ibb.co/8dT8L8V/quote-img.png"
+              alt="dois pontos"
+            />
+            <p class="text-balance">
+              Lorem ipsum dolor, sit amet consectetur adipisicing elit. At
+              accusantium repellat consequuntur nemo nesciunt, aliquam est esse
+              eos vel tempora! Temporibus adipisci atque laborum ab nobis a nam
+              pariatur accusamus?
+            </p>
+            <img
+              src="https://i.ibb.co/4JLPK4b/pic-2.png"
+              alt=""
+              class="rounded-[50%] w-20 h-20"
+            />
+            <h3 class="font-bold text-2xl">Elizabeth Caolo</h3>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="endereco" class="w-full mt-[100px]">
+      <div class="flex flex-col gap-15 mx-auto max-w-7xl w-9/10 text-white">
+        <h2 class="text-center text-5xl font-bold">
+          <span class="text-[#d3ad7f]">Nosso</span> Endereço
+        </h2>
+        <div>
+          <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3941.77176187706!2d13.218003575935334!3d-8.900799191155507!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x1a51f5315b67e029%3A0x304b39704e48481d!2sInstituto%20polit%C3%A9cnico%20Industrial%20Kilamba%20Kiaxi%20N%C2%BA%208056%20%22Nova%20Vida%22!5e0!3m2!1spt-PT!2sao!4v1756154903050!5m2!1spt-PT!2sao"
+            style="border: 0"
+            allowfullscreen=""
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            class="mx-auto w-full max-w-7xl h-[400px]"
+          ></iframe>
+        </div>
+      </div>
+    </section>
+
+    <footer class="w-full flex justify-center items-center gap-3 my-10 text-3xl">
+      <div class="py-[5px]  rounded-[50%] cursor-pointer px-[10px] hover:bg-[#d3ad7f]">
+        <i class="fa-brands fa-instagram text-white "></i>
+      </div>
+      <div class="py-[5px]  rounded-[50%] cursor-pointer px-[10px] hover:bg-[#d3ad7f]">
+        <i class="fa-brands fa-whatsapp text-white "></i>
+      </div>
+      <div class="py-[5px]  rounded-[50%] cursor-pointer px-[10px] hover:bg-[#d3ad7f]">
+        <i class="fa-brands fa-facebook text-white "></i>
+      </div>
+    </footer>
+
+    <script>
+      const menuMobile = document.getElementById("menu-mobile");
+      const menuMobileX = document.getElementById("menu-mobile-x");
+      const menu = document.getElementById("mobile-nav-list");
+
+      menuMobile.addEventListener("click", () => {
+        menuMobile.classList.toggle("hidden");
+        menuMobileX.classList.toggle("hidden");
+        menu.classList.toggle("hidden");
+      });
+      menuMobileX.addEventListener("click", () => {
+        menuMobile.classList.toggle("hidden");
+        menuMobileX.classList.toggle("hidden");
+        menu.classList.toggle("hidden");
+      });
+
+      menu.addEventListener("click", (e) => {
+        if (e.target.classList.contains("text-white"))
+          menuMobile.classList.toggle("hidden");
+          menuMobileX.classList.toggle("hidden");
+          menu.classList.toggle("hidden");
+        return null
+      });
+    </script>
+  </body>
+</html>

@@ -1,0 +1,18 @@
+@import 'tailwindcss';
+@layer utilities {
+  .main-color {
+    color: #d3ad7f;
+  }
+  .black {
+    color: #13131a;
+  }
+  .bg {
+    background-color: #010103; /* coloquei background-color aqui, não color */
+  }
+  .border {
+    border: 0.1rem solid rgba(255, 255, 255, 0.3);
+  }
+  .font-size {
+    font-size: 10px;
+  }
+}
